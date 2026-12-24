@@ -1,3 +1,5 @@
+> **Note:** This is a development snapshot from April 2024, not the final version submitted for the course. Known issues: comparisons inside `if` fail to parse, and user-defined functions must be called as `(add (5 3))` rather than `(add 5 3)`.
+
 README for LISP Interpreter
 
 Overview:
